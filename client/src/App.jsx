@@ -10,11 +10,12 @@ import InvoiceDetails from "./pages/Invoices/InvoiceDetails";
 import CreateInvoices from "./pages/Invoices/CreateInvoices";
 import ProfilePage from "./pages/Profile/ProfilePage";
 import ProtectedRoute from "./components/auth/ProtectedRoute";
+import { AuthProvider } from "./context/AuthContext";
 
 
 const App = () => {
   return (
-    <div>
+    <AuthProvider>
       <Router>
         <Routes>
 
@@ -49,7 +50,7 @@ const App = () => {
         }
       />
 
-    </div>
+    </AuthProvider>
   );
 };
 

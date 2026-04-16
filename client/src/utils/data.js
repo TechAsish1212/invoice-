@@ -33,7 +33,7 @@ export const features = [
 
 export const testimonials = [
   {
-    quote: "AI Invoice has completely transformed how I manage my invoices. It's fast, reliable, and intuitive!",
+    quote: "AI Invoice has completely transformed how I manage my invoices. It's fast, reliable, and intuitive!", 
     author: "Asish Bera",
     title: "Founder, TechStart",
     avatar: "https://randomuser.me/api/portraits/men/32.jpg",

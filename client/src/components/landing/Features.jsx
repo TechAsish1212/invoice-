@@ -44,7 +44,7 @@ import { FaLongArrowAltRight } from "react-icons/fa";
 
 const Features = () => {
     return (
-        <section id="features" className="py-20 lg:py-28 bg-gray-50 dark:bg-slate-900">
+        <section id="features" className="py-20 lg:py-28 dark:bg-slate-900 bg-slate-900 ">
             {/* Section Heading */}
             <div className="max-w-6xl mx-auto px-6 text-center mb-12 py-5">
                 <h2 className="text-3xl md:text-4xl font-bold font-display text-[#3E9E8C] mb-3">
@@ -62,7 +62,7 @@ const Features = () => {
                     return (
                         <div
                             key={index}
-                            className="bg-white dark:bg-slate-800 p-6 rounded-xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1"
+                            className=" dark:bg-slate-800 bg-slate-800 p-6 rounded-xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1"
                         >
                             {/* Icon */}
                             <div className="flex justify-center mb-6 items-center transition-transform duration-300">
@@ -75,7 +75,7 @@ const Features = () => {
                             </h3>
 
                             {/* Description */}
-                            <p className="text-gray-400 dark:text-gray-300 text-sm font-outfit">
+                            <p className="text-gray-300 dark:text-gray-300 text-sm font-outfit">
                                 {feature.description}
                             </p>
 

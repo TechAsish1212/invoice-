@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 
 const Footer = () => {
   return (
-    <footer className="bg-slate-900 text-gray-300 py-14 ">
+    <footer className="dark:bg-slate-900 bg-slate-900  text-gray-300 py-14 ">
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
         
         {/* Logo & About */}

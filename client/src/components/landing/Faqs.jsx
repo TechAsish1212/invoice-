@@ -63,7 +63,7 @@ import { FaQuestionCircle } from 'react-icons/fa';
 
 const Faqs = () => {
     return (
-        <section id="faqs" className="py-20 lg:py-28 bg-white dark:bg-slate-900">
+        <section id="faqs" className="py-20 lg:py-28 dark:bg-slate-900 bg-slate-900 ">
             <div className="max-w-6xl mx-auto px-6 text-center mb-16">
                 <h2 className="text-3xl md:text-4xl font-bold font-display text-[#3E9E8C] mb-3">
                     Frequently Asked Questions
@@ -77,18 +77,18 @@ const Faqs = () => {
                 {faqs.map((faq, index) => (
                     <div
                         key={index}
-                        className="bg-gray-50 dark:bg-slate-800 border border-gray-100 dark:border-slate-700 rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all duration-300 group"
+                        className="bg-slate-800 dark:bg-slate-800 border border-gray-700 dark:border-slate-700 rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all duration-300 group"
                     >
                         <div className="flex items-center mb-4">
                             <div className="w-10 h-10 flex items-center justify-center bg-[#E0F4EF] rounded-xl group-hover:bg-[#3E9E8C] transition-colors duration-300">
                                 <FaQuestionCircle className="text-[#3E9E8C] group-hover:text-white text-xl" />
                             </div>
-                            <h3 className="ml-3 text-lg font-semibold text-gray-800 dark:text-gray-100 group-hover:text-[#3E9E8C] transition-colors duration-300">
+                            <h3 className="ml-3 text-lg font-semibold text-gray-100 dark:text-gray-100 group-hover:text-[#3E9E8C] transition-colors duration-300">
                                 {faq.question}
                             </h3>
                         </div>
 
-                        <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed font-outfit">
+                        <p className="text-gray-300 dark:text-gray-300 text-sm leading-relaxed font-outfit">
                             {faq.answer}
                         </p>
                     </div>

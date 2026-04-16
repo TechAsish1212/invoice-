@@ -1,2 +1,3 @@
 import hero_img from './collegelife.jpg';
-export { hero_img };
+import asish from './asish_profile.jpg'
+export { hero_img, asish };

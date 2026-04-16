@@ -149,7 +149,7 @@ const Headers = () => {
     }, [])
 
     return (
-        <header className={`fixed top-0 w-full z-50 transition-all duration-300  ${isScrolled ? 'bg-white dark:bg-slate-900 backdrop-blur-sm shadow-lg' : ""}`}>
+        <header className={`fixed top-0 w-full z-50 transition-all duration-300  ${isScrolled ? ' dark:bg-slate-900 bg-slate-900  backdrop-blur-sm shadow-lg' : ""}`}>
 
             <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-20'>
                 <div className='flex items-center justify-between h-16 lg:h-20'>
@@ -157,7 +157,7 @@ const Headers = () => {
                         <div className='w-8 h-8 bg-[#3E9E8C] rounded-md flex items-center justify-center'>
                             <FaFileCode className='w-4 h-4 text-white' />
                         </div>
-                        <span className='font-bold text-xl text-gray-800 dark:text-white'>AI Invoice</span>
+                        <span className='font-bold text-xl text-white dark:text-white'>AI Invoice</span>
                     </div>
 
                     {/* Desktop Menu */}
@@ -194,7 +194,7 @@ const Headers = () => {
 
                     {/* Mobile Menu Button */}
                     <div className='lg:hidden'>
-                        <button onClick={() => setIsMenuOpen(!isMenuOpen)} className='p-2 rounded-lg text-gray-700 dark:text-gray-300 hover:text-[#3E9E8C] hover:bg-gray-100 dark:hover:bg-slate-800 transition-colors duration-200'>
+                        <button onClick={() => setIsMenuOpen(!isMenuOpen)} className='p-2 rounded-lg text-white dark:text-gray-300 hover:text-[#3E9E8C] hover:bg-gray-100 dark:hover:bg-slate-800 transition-colors duration-200'>
                             {isMenuOpen ? <RiCloseLargeFill className='w-6 h-6' /> : <TbMenu2 className='w-6 h-6' />}
                         </button>
                     </div>
